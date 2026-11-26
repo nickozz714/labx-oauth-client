@@ -1,0 +1,7 @@
+{
+  "client_id": "https://nickozz714.github.io/labx-oauth-client/proef-b.json",
+  "client_name": "LabX",
+  "redirect_uris": [
+    "https://nickozz714.github.io/labx-oauth-client/terug"
+  ]
+}

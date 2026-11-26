@@ -1,0 +1,7 @@
+{
+  "client_id": "https://nickozz714.github.io/labx-oauth-client/proef-a.json",
+  "client_name": "LabX",
+  "redirect_uris": [
+    "https://192.168.2.15:8443/api/mcp-oauth/terug"
+  ]
+}
